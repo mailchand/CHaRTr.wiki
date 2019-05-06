@@ -4,3 +4,4 @@ This Wiki is meant to be a way for providing user documentation so that CHaRTr c
 
 
 ***
+[Compiling the shared object file](https://github.com/mailchand/CHaRTr/wiki/Compiling-Shared-Object-file)
